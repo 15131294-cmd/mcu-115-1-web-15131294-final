@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>簡嫚均｜資管系學習作品集</title>
+  <meta name="description" content="銘傳大學資訊管理學系學生簡嫚均的學習作品集">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 導覽列 -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="主選單">
+      <a href="#home" class="brand">簡嫚均<span>.Portfolio</span></a>
+      <button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首頁 -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-photo reveal">
+          <!-- TODO: 換成個人照片，例如 images/avatar.jpg -->
+          <img src="images/avatar.svg" alt="簡嫚均的頭像（暫用圖）" width="320" height="320">
+        </div>
+        <div class="hero-text reveal">
+          <p class="eyebrow">銘傳大學 資訊管理學系</p>
+          <h1>簡嫚均</h1>
+          <p class="headline">資訊管理系學生<br>探索 AI 工具與網頁開發的學習者</p>
+          <p class="slogan">從學習出發，把想法一步步做成作品。</p>
+          <p>我目前是資管系大一學生，正在學習網頁開發與程式設計，也對 AI 工具的應用與實作有興趣。希望透過持續練習，累積屬於自己的作品。</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="resume-btn">Download Resume</button>
+            <a href="#portfolio" class="btn btn-outline">查看作品</a>
+          </div>
+          <p class="resume-message" id="resume-message" role="status"></p>
+          <a class="social" href="https://github.com/15131294-cmd" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 以下區塊於後續階段完成 -->
+    <!-- 關於我 -->
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About 關於我</h2>
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3>自我介紹</h3>
+            <p>目前就讀資訊管理學系，正在學習網頁開發、程式設計與數位工具。</p>
+            <p>對 AI 工具的應用與實作有興趣，希望透過學習與實作，將想法轉化為實際作品。</p>
+          </article>
+          <article class="card reveal">
+            <h3>教育背景</h3>
+            <!-- TODO: 之後有新的學歷或階段，複製一個 li 往上加 -->
+            <ol class="timeline">
+              <li>
+                <p class="time">2026 年入學－就讀中</p>
+                <h4>銘傳大學</h4>
+                <p>資訊管理學系</p>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 技能：內容由 js/config.js 產生 -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills 技能</h2>
+        <p>百分比為目前的學習自評，會隨學習持續更新。</p>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+    <!-- 作品集 -->
+    <section id="portfolio" class="section alt">
+      <div class="container">
+        <h2>Portfolio 作品集</h2>
+        <div class="works-grid">
+          <article class="card work reveal">
+            <img src="images/web.svg" alt="個人作品集網站示意圖" width="400" height="225">
+            <h3>個人作品集網站</h3>
+            <p>用 HTML、CSS、JavaScript 製作的課程期末作業。</p>
+            <p class="meta">工具：HTML、CSS、JavaScript、GitHub<br>狀態：進行中</p>
+            <button type="button" class="btn btn-outline" data-dialog="work-web">查看詳情</button>
+            <dialog id="work-web" aria-labelledby="title-web">
+              <h3 id="title-web">個人作品集網站</h3>
+              <p>這是我的動態網頁程式設計期末作業。內容包含固定導覽列、響應式版面和技能進度條，製作過程中使用 AI 工具輔助，之後會持續擴充。</p>
+              <form method="dialog"><button class="btn btn-primary">關閉</button></form>
+            </dialog>
+          </article>
+          <article class="card work reveal">
+            <img src="images/python.svg" alt="Python 學習紀錄示意圖" width="400" height="225">
+            <h3>Python 學習紀錄</h3>
+            <p>整理 Python 學習內容的紀錄。</p>
+            <p class="meta">工具：Python<br>狀態：整理中</p>
+            <button type="button" class="btn btn-outline" data-dialog="work-python">查看詳情</button>
+            <dialog id="work-python" aria-labelledby="title-python">
+              <h3 id="title-python">Python 學習紀錄</h3>
+              <p>目前沒有紀錄。</p>
+              <form method="dialog"><button class="btn btn-primary">關閉</button></form>
+            </dialog>
+          </article>
+          <article class="card work reveal">
+            <img src="images/java.svg" alt="Java 學習紀錄示意圖" width="400" height="225">
+            <h3>Java 學習紀錄</h3>
+            <p>自學 Java 基礎的紀錄。</p>
+            <p class="meta">工具：Java<br>狀態：進行中</p>
+            <button type="button" class="btn btn-outline" data-dialog="work-java">查看詳情</button>
+            <dialog id="work-java" aria-labelledby="title-java">
+              <h3 id="title-java">Java 學習紀錄</h3>
+              <p>目前沒有紀錄。</p>
+              <form method="dialog"><button class="btn btn-primary">關閉</button></form>
+            </dialog>
+          </article>
+          <article class="card work reveal">
+            <img src="images/ai.svg" alt="AI 工具應用探索示意圖" width="400" height="225">
+            <h3>AI 工具應用探索</h3>
+            <p>探索用 AI 工具輔助學習與實作。</p>
+            <p class="meta">工具：AI Tools<br>狀態：探索中</p>
+            <button type="button" class="btn btn-outline" data-dialog="work-ai">查看詳情</button>
+            <dialog id="work-ai" aria-labelledby="title-ai">
+              <h3 id="title-ai">AI 工具應用探索</h3>
+              <p>目前沒有紀錄。</p>
+              <form method="dialog"><button class="btn btn-primary">關閉</button></form>
+            </dialog>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 經歷 -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience 經歷</h2>
+        <ol class="timeline experience-list">
+          <li class="card reveal">
+            <p class="time">課程</p>
+            <h3>修習「動態網頁程式設計」，製作本作品集網站</h3>
+          </li>
+          <li class="card reveal">
+            <p class="time">自學</p>
+            <h3>學習 Java 基礎</h3>
+          </li>
+          <li class="card reveal">
+            <p class="time">探索</p>
+            <h3>使用 AI 工具輔助學習或實作</h3>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <!-- 聯絡方式 -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact 聯絡我</h2>
+        <div class="contact-grid">
+          <div class="card reveal">
+            <h3>聯絡資訊</h3>
+            <p>Email：<a href="mailto:15131294@me.mcu.edu.tw">15131294@me.mcu.edu.tw</a></p>
+            <p>GitHub：<a href="https://github.com/15131294-cmd" target="_blank" rel="noopener noreferrer">15131294-cmd</a></p>
+          </div>
+          <!-- 靜態網站無法寄信，目前只做欄位檢查 -->
+          <form class="card reveal" id="contact-form">
+            <h3>聯絡表單</h3>
+            <label for="name">姓名</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="message">訊息</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button type="submit" class="btn btn-primary">送出</button>
+            <p class="form-message" id="form-message" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© 2026 簡嫚均</footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

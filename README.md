@@ -10,4 +10,4 @@
 用瀏覽器開啟 src/index.html
 
 ## 網址（啟用 GitHub Pages 後）
-https://15131294-cmd.github.io/mcu-114-1-web-15131294-final/src/
+https://15131294-cmd.github.io/mcu-115-1-web-15131294-final/src/
